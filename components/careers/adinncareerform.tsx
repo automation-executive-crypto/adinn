@@ -35,18 +35,19 @@ const jobRoles = [
     description: "Efficiently plan, prioritize and manage daily operational tasks",
     location: "Madurai / Onsite",
   },
-   {
-    id: 6,
-    title: "Flutter Developer",
-    description: "Strong understanding of Flutter and Dart for building cross-platform applications",
-    location: "Madurai / Onsite",
-  },
-  {
-    id: 7,
-    title: "Next.Js Developer",
-    description: "Strong understanding of Next.js framework and React for building server-side rendered and static web applications",
-    location: "Madurai / Onsite",
-  },
+  // Hidden for now (not shown on the frontend). Uncomment to show again.
+  // {
+  //   id: 6,
+  //   title: "Flutter Developer",
+  //   description: "Strong understanding of Flutter and Dart for building cross-platform applications",
+  //   location: "Madurai / Onsite",
+  // },
+  // {
+  //   id: 7,
+  //   title: "Next.Js Developer",
+  //   description: "Strong understanding of Next.js framework and React for building server-side rendered and static web applications",
+  //   location: "Madurai / Onsite",
+  // },
 ];
 // const jobRole = [
 //   {
